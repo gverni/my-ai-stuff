@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+*.log
+# clasp OAuth token (project-local login)
+.clasprc.json
+# NOTE: .clasp.json and .webapp-deployment.json are deliberately NOT ignored.
+# .webapp-deployment.json holds the deployment ID that keeps the URL stable.

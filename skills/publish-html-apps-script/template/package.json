@@ -1,0 +1,17 @@
+{
+  "name": "__NAME__",
+  "version": "1.0.0",
+  "private": true,
+  "description": "__TITLE__ - slides published as a Google Apps Script web app.",
+  "scripts": {
+    "login": "clasp login",
+    "inline": "node scripts/inline.mjs",
+    "push": "clasp push -f",
+    "release": "node scripts/release.mjs",
+    "urls": "node scripts/urls.mjs",
+    "open": "clasp open"
+  },
+  "devDependencies": {
+    "@google/clasp": "^2.4.2"
+  }
+}

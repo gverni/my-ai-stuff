@@ -1,0 +1,9 @@
+{
+  "timeZone": "__TIMEZONE__",
+  "exceptionLogging": "STACKDRIVER",
+  "runtimeVersion": "V8",
+  "webapp": {
+    "access": "__ACCESS__",
+    "executeAs": "__EXECUTE_AS__"
+  }
+}
