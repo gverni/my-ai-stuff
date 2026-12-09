@@ -1,5 +1,7 @@
 # copy-last
 
+> **Archived / deprecated.** Claude Code now has a built-in command to copy the last response, so this skill is no longer needed. I am keeping it here for historical reasons only. It is not maintained.
+
 Copies the last Claude response to your clipboard in either raw markdown or formatted HTML.
 
 ## Usage
